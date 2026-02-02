@@ -46,3 +46,26 @@ public class TesoroDuplicado {
 
         return tabla;
     }
+
+    public static Map<String, Integer> combinarMapas(
+            Map<String, Integer> hashMap,
+            Map<String, Integer> hashTable) {
+
+        return Stream.concat(
+                        hashMap.entrySet().stream(),
+                        hashTable.entrySet().stream()
+                )
+                .collect(Collectors.toMap(
+                        entry -> entry.getKey().toUpperCase(),
+                        Map.Entry::getValue,
+                        (valorHashMap, valorHashTable) -> valorHashTable,
+                        TreeMap::new
+                ));
+    }
+
+    public static void imprimirMapa(Map<String, Integer> mapa) {
+        mapa.forEach((clave, valor) ->
+                System.out.println("Clave: " + clave + " | Valor: " + valor)
+        );
+    }
+}
