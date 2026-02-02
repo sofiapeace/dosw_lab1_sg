@@ -10,6 +10,8 @@
 ### Preparacion del repositorio
 
 ### Reto uno
+![Captura del Reto 1](imagenes/reto1sol.png)
+Para este reto debiamos imprimir un saludo de bienvenidada con los nombres de nosotros, la edad, el correo y el semestre, una de las condiciones era usar lambda.
 
 ### Reto dos
 
