@@ -15,3 +15,22 @@ public class EcoMisterioso {
 
         return builder.toString();
     }
+
+    public static String invertirConBuffer(String mensaje) {
+        StringBuffer buffer = new StringBuffer(mensaje);
+        return buffer.reverse().toString();
+    }
+
+    public static String ecoMisterioso(String mensaje) {
+        String repetido = repetirConBuilder(mensaje);
+        return invertirConBuffer(repetido);
+    }
+
+    public static void main(String[] args) {
+
+        Supplier<String> eco = () -> ecoMisterioso("hola");
+
+        String resultado = eco.get();
+        System.out.println(resultado);
+    }
+}
