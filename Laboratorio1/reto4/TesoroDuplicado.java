@@ -2,7 +2,6 @@ import java.util.*;
 import java.util.stream.Collectors;
 
 public class TesoroDuplicado {
-
     public static void main(String[] args) {
       
         List<Map.Entry<String, Integer>> listaHashMap = List.of(
@@ -69,3 +68,7 @@ public class TesoroDuplicado {
         );
     }
 }
+
+
+
+
